@@ -6,15 +6,6 @@
     <title>Ishwar Prasad | Accessibility & Digital Learning Specialist</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- EmailJS SDK -->
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/index.min.js"></script>
-    <script type="text/javascript">
-       (function(){
-          emailjs.init({
-            publicKey: "pC8qX8szrm3Jkz6lu", // Replace with your EmailJS Public Key
-          });
-       })();
-    </script>
 </head>
 <body>
 
@@ -192,7 +183,7 @@
         <div class="container">
             <h2 class="section-title">Get In Touch</h2>
             <div class="contact-wrapper">
-                <div class="contact-info">
+                <div class="contact-info" style="flex: 1; max-width: 100%;">
                     <h3>Let's build something accessible together.</h3>
                     <p>Feel free to reach out for opportunities, collaborations, or professional consultations regarding ePub architecture and WCAG compliance.</p>
                     <div class="info-item">
@@ -208,19 +199,6 @@
                         <span>Raj Enclave, Chhapraula, Ghaziabad</span>
                     </div>
                 </div>
-                <!-- Updated form with IDs for JavaScript processing -->
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="from_name" placeholder="Your Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="from_email" placeholder="Your Email" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
-                </form>
             </div>
         </div>
     </section>
